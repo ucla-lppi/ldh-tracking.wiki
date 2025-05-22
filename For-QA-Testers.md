@@ -44,7 +44,3 @@ Welcome! Follow these steps to get up and running with the QA workflow for the p
 ## Communication
 
 If you need to discuss or clarify an issue, use the comment box at the bottom of the issue to communicate with your team.
-
----
-
-Happy testing! 🎉
