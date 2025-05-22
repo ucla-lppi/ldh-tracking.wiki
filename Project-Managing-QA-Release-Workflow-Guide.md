@@ -1,6 +1,4 @@
-For Project Managers
-
-Starting a New QA Release Cycle
+## Starting a New QA Release Cycle
 
 - Go to the Projects tab at the top of this GitHub repository.
 - Find the QA template project (named qa-release-template).
