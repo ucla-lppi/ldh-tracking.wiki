@@ -10,6 +10,7 @@ For browser tests start here:
 
 ### Important links
 - [Project Board](https://github.com/ucla-lppi/ldh-tracking/projects)
+- [QA Testing Website](https://forio.com/app/lppi/latino-data-hub-test/)
 
 
 ### Additional Resources
