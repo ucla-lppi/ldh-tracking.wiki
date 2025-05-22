@@ -13,7 +13,8 @@ Welcome! Follow these steps to get up and running with the QA workflow for the p
 
 ## QA Workflow
 
-The QA testing site is: https://forio.com/app/lppi/latino-data-hub-test/#/issue-areas/new-indicators
+The QA testing site is: 
+- https://forio.com/app/lppi/latino-data-hub-test/#/issue-areas/new-indicators
 
 
 1. **Navigate to the current QA release project** under the Projects tab.
